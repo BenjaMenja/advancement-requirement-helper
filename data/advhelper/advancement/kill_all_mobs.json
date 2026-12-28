@@ -1,0 +1,636 @@
+{
+  "criteria": {
+    "blaze": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:blaze"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "bogged": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:bogged"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "breeze": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:breeze"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "camel_husk": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:camel_husk"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "cave_spider": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:cave_spider"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "creaking": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:creaking"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "creeper": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:creeper"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "drowned": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:drowned"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "elder_guardian": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:elder_guardian"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "ender_dragon": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:ender_dragon"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "enderman": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:enderman"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "endermite": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:endermite"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "evoker": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:evoker"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "frostbite": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:frostbite"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "ghast": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:ghast"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "guardian": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:guardian"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "hoglin": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:hoglin"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "husk": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:husk"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "magma_cube": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:magma_cube"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "parched": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:parched"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "phantom": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:phantom"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "piglin": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:piglin"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "piglin_brute": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:piglin_brute"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "pillager": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:pillager"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "ravager": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:ravager"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "shulker": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:shulker"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "silverfish": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:silverfish"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "skeleton": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:skeleton"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "slime": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:slime"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "spider": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:spider"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "stray": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:stray"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "vex": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:vex"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "vindicator": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:vindicator"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "witch": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:witch"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "wither": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:wither"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "wither_skeleton": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:wither_skeleton"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "zoglin": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:zoglin"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "zombie": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:zombie"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "zombie_horse": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:zombie_horse"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "zombie_nautilus": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:zombie_nautilus"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "zombie_villager": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:zombie_villager"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "zombified_piglin": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:zombified_piglin"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    }
+  },
+  "requirements": [
+    [
+      "blaze"
+    ],
+    [
+      "bogged"
+    ],
+    [
+      "breeze"
+    ],
+    [
+      "camel_husk"
+    ],
+    [
+      "cave_spider"
+    ],
+    [
+      "creaking"
+    ],
+    [
+      "creeper"
+    ],
+    [
+      "drowned"
+    ],
+    [
+      "elder_guardian"
+    ],
+    [
+      "ender_dragon"
+    ],
+    [
+      "enderman"
+    ],
+    [
+      "endermite"
+    ],
+    [
+      "evoker"
+    ],
+    [
+      "frostbite"
+    ],
+    [
+      "ghast"
+    ],
+    [
+      "guardian"
+    ],
+    [
+      "hoglin"
+    ],
+    [
+      "husk"
+    ],
+    [
+      "magma_cube"
+    ],
+    [
+      "parched"
+    ],
+    [
+      "phantom"
+    ],
+    [
+      "piglin"
+    ],
+    [
+      "piglin_brute"
+    ],
+    [
+      "pillager"
+    ],
+    [
+      "ravager"
+    ],
+    [
+      "shulker"
+    ],
+    [
+      "silverfish"
+    ],
+    [
+      "skeleton"
+    ],
+    [
+      "slime"
+    ],
+    [
+      "spider"
+    ],
+    [
+      "stray"
+    ],
+    [
+      "vex"
+    ],
+    [
+      "vindicator"
+    ],
+    [
+      "witch"
+    ],
+    [
+      "wither_skeleton"
+    ],
+    [
+      "wither"
+    ],
+    [
+      "zoglin"
+    ],
+    [
+      "zombie_villager"
+    ],
+    [
+      "zombie"
+    ],
+    [
+      "zombie_horse"
+    ],
+    [
+      "zombie_nautilus"
+    ],
+    [
+      "zombified_piglin"
+    ]
+  ]
+}

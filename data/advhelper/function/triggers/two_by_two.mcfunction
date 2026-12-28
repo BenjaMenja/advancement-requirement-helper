@@ -34,6 +34,8 @@ execute unless entity @s[advancements={advhelper:bred_all_animals={mooshroom=tru
 
 execute unless entity @s[advancements={advhelper:bred_all_animals={mule=true}}] run tellraw @s {"text":"- Mule","color":"red"}
 
+execute unless entity @s[advancements={advhelper:bred_all_animals={nautilus=true}}] run tellraw @s {"text":"- Nautilus","color":"red"}
+
 execute unless entity @s[advancements={advhelper:bred_all_animals={ocelot=true}}] run tellraw @s {"text":"- Ocelot","color":"red"}
 
 execute unless entity @s[advancements={advhelper:bred_all_animals={panda=true}}] run tellraw @s {"text":"- Panda","color":"red"}

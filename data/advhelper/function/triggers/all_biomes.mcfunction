@@ -16,6 +16,8 @@ execute unless entity @s[advancements={advhelper:adventuring_time={cherry_grove=
 
 execute unless entity @s[advancements={advhelper:adventuring_time={cold_ocean=true}}] run tellraw @s {"text":"- Cold Ocean","color":"red"}
 
+execute unless entity @s[advancements={advhelper:adventuring_time={dappled_forest=true}}] run tellraw @s {"text":"- Dappled Forest","color":"red"}
+
 execute unless entity @s[advancements={advhelper:adventuring_time={dark_forest=true}}] run tellraw @s {"text":"- Dark Forest","color":"red"}
 
 execute unless entity @s[advancements={advhelper:adventuring_time={deep_cold_ocean=true}}] run tellraw @s {"text":"- Deep Cold Ocean","color":"red"}
@@ -46,6 +48,8 @@ execute unless entity @s[advancements={advhelper:adventuring_time={frozen_peaks=
 
 execute unless entity @s[advancements={advhelper:adventuring_time={grove=true}}] run tellraw @s {"text":"- Grove","color":"red"}
 
+execute unless entity @s[advancements={advhelper:adventuring_time={ice_caves=true}}] run tellraw @s {"text":"- Ice Caves","color":"red"}
+
 execute unless entity @s[advancements={advhelper:adventuring_time={ice_spikes=true}}] run tellraw @s {"text":"- Ice Spikes","color":"red"}
 
 execute unless entity @s[advancements={advhelper:adventuring_time={jagged_peaks=true}}] run tellraw @s {"text":"- Jagged Peaks","color":"red"}
@@ -70,6 +74,8 @@ execute unless entity @s[advancements={advhelper:adventuring_time={old_growth_pi
 
 execute unless entity @s[advancements={advhelper:adventuring_time={old_growth_spruce_taiga=true}}] run tellraw @s {"text":"- Old Growth Spruce Taiga","color":"red"}
 
+execute unless entity @s[advancements={advhelper:adventuring_time={pale_garden=true}}] run tellraw @s {"text":"- Pale Garden","color":"red"}
+
 execute unless entity @s[advancements={advhelper:adventuring_time={plains=true}}] run tellraw @s {"text":"- Plains","color":"red"}
 
 execute unless entity @s[advancements={advhelper:adventuring_time={river=true}}] run tellraw @s {"text":"- River","color":"red"}
@@ -91,6 +97,8 @@ execute unless entity @s[advancements={advhelper:adventuring_time={sparse_jungle
 execute unless entity @s[advancements={advhelper:adventuring_time={stony_peaks=true}}] run tellraw @s {"text":"- Stony Peaks","color":"red"}
 
 execute unless entity @s[advancements={advhelper:adventuring_time={stony_shore=true}}] run tellraw @s {"text":"- Stony Shore","color":"red"}
+
+execute unless entity @s[advancements={advhelper:adventuring_time={sulfur_caves=true}}] run tellraw @s {"text":"- Sulfur Caves","color":"red"}
 
 execute unless entity @s[advancements={advhelper:adventuring_time={sunflower_plains=true}}] run tellraw @s {"text":"- Sunflower Plains","color":"red"}
 

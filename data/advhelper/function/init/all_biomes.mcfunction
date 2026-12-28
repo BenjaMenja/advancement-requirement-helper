@@ -33,6 +33,11 @@ execute if score @s adv.success matches 1 run advancement grant @s only advhelpe
 execute if score @s adv.success matches 1 run advancement grant @s only minecraft:adventure/adventuring_time minecraft:dark_forest
 scoreboard players set @s adv.success 0
 
+execute store success score @s adv.success run advancement revoke @s only minecraft:adventure/adventuring_time minecraft:dappled_forest
+execute if score @s adv.success matches 1 run advancement grant @s only advhelper:adventuring_time dappled_forest
+execute if score @s adv.success matches 1 run advancement grant @s only minecraft:adventure/adventuring_time minecraft:dappled_forest
+scoreboard players set @s adv.success 0
+
 execute store success score @s adv.success run advancement revoke @s only minecraft:adventure/adventuring_time minecraft:deep_cold_ocean
 execute if score @s adv.success matches 1 run advancement grant @s only advhelper:adventuring_time deep_cold_ocean
 execute if score @s adv.success matches 1 run advancement grant @s only minecraft:adventure/adventuring_time minecraft:deep_cold_ocean
@@ -108,6 +113,11 @@ execute if score @s adv.success matches 1 run advancement grant @s only advhelpe
 execute if score @s adv.success matches 1 run advancement grant @s only minecraft:adventure/adventuring_time minecraft:ice_spikes
 scoreboard players set @s adv.success 0
 
+execute store success score @s adv.success run advancement revoke @s only minecraft:adventure/adventuring_time minecraft:ice_caves
+execute if score @s adv.success matches 1 run advancement grant @s only advhelper:adventuring_time ice_caves
+execute if score @s adv.success matches 1 run advancement grant @s only minecraft:adventure/adventuring_time minecraft:ice_caves
+scoreboard players set @s adv.success 0
+
 execute store success score @s adv.success run advancement revoke @s only minecraft:adventure/adventuring_time minecraft:jagged_peaks
 execute if score @s adv.success matches 1 run advancement grant @s only advhelper:adventuring_time jagged_peaks
 execute if score @s adv.success matches 1 run advancement grant @s only minecraft:adventure/adventuring_time minecraft:jagged_peaks
@@ -161,6 +171,11 @@ scoreboard players set @s adv.success 0
 execute store success score @s adv.success run advancement revoke @s only minecraft:adventure/adventuring_time minecraft:old_growth_spruce_taiga
 execute if score @s adv.success matches 1 run advancement grant @s only advhelper:adventuring_time old_growth_spruce_taiga
 execute if score @s adv.success matches 1 run advancement grant @s only minecraft:adventure/adventuring_time minecraft:old_growth_spruce_taiga
+scoreboard players set @s adv.success 0
+
+execute store success score @s adv.success run advancement revoke @s only minecraft:adventure/adventuring_time minecraft:pale_garden
+execute if score @s adv.success matches 1 run advancement grant @s only advhelper:adventuring_time pale_garden
+execute if score @s adv.success matches 1 run advancement grant @s only minecraft:adventure/adventuring_time minecraft:pale_garden
 scoreboard players set @s adv.success 0
 
 execute store success score @s adv.success run advancement revoke @s only minecraft:adventure/adventuring_time minecraft:plains
@@ -221,6 +236,11 @@ scoreboard players set @s adv.success 0
 execute store success score @s adv.success run advancement revoke @s only minecraft:adventure/adventuring_time minecraft:sunflower_plains
 execute if score @s adv.success matches 1 run advancement grant @s only advhelper:adventuring_time sunflower_plains
 execute if score @s adv.success matches 1 run advancement grant @s only minecraft:adventure/adventuring_time minecraft:sunflower_plains
+scoreboard players set @s adv.success 0
+
+execute store success score @s adv.success run advancement revoke @s only minecraft:adventure/adventuring_time minecraft:sulfur_caves
+execute if score @s adv.success matches 1 run advancement grant @s only advhelper:adventuring_time sulfur_caves
+execute if score @s adv.success matches 1 run advancement grant @s only minecraft:adventure/adventuring_time minecraft:sulfur_caves
 scoreboard players set @s adv.success 0
 
 execute store success score @s adv.success run advancement revoke @s only minecraft:adventure/adventuring_time minecraft:swamp

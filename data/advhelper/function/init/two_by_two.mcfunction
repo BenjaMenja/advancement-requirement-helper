@@ -83,6 +83,11 @@ execute if score @s adv.success matches 1 run advancement grant @s only advhelpe
 execute if score @s adv.success matches 1 run advancement grant @s only minecraft:husbandry/bred_all_animals minecraft:ocelot
 scoreboard players set @s adv.success 0
 
+execute store success score @s adv.success run advancement revoke @s only minecraft:husbandry/bred_all_animals minecraft:nautlius
+execute if score @s adv.success matches 1 run advancement grant @s only advhelper:bred_all_animals nautlius
+execute if score @s adv.success matches 1 run advancement grant @s only minecraft:husbandry/bred_all_animals minecraft:nautlius
+scoreboard players set @s adv.success 0
+
 execute store success score @s adv.success run advancement revoke @s only minecraft:husbandry/bred_all_animals minecraft:panda
 execute if score @s adv.success matches 1 run advancement grant @s only advhelper:bred_all_animals panda
 execute if score @s adv.success matches 1 run advancement grant @s only minecraft:husbandry/bred_all_animals minecraft:panda

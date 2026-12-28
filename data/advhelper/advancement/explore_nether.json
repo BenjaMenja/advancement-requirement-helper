@@ -1,0 +1,76 @@
+{
+  "criteria": {
+    "basalt_deltas": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "biomes": "minecraft:basalt_deltas"
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    },
+    "crimson_forest": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "biomes": "minecraft:crimson_forest"
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    },
+    "nether_wastes": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "biomes": "minecraft:nether_wastes"
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    },
+    "soul_sand_valley": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "biomes": "minecraft:soul_sand_valley"
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    },
+    "warped_forest": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "biomes": "minecraft:warped_forest"
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    }
+  },
+  "requirements": [
+    [
+      "nether_wastes"
+    ],
+    [
+      "soul_sand_valley"
+    ],
+    [
+      "warped_forest"
+    ],
+    [
+      "crimson_forest"
+    ],
+    [
+      "basalt_deltas"
+    ]
+  ]
+}

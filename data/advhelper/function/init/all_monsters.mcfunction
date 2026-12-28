@@ -3,9 +3,29 @@ execute if score @s adv.success matches 1 run advancement grant @s only advhelpe
 execute if score @s adv.success matches 1 run advancement grant @s only minecraft:adventure/kill_all_mobs minecraft:blaze
 scoreboard players set @s adv.success 0
 
+execute store success score @s adv.success run advancement revoke @s only minecraft:adventure/kill_all_mobs minecraft:bogged
+execute if score @s adv.success matches 1 run advancement grant @s only advhelper:kill_all_mobs bogged
+execute if score @s adv.success matches 1 run advancement grant @s only minecraft:adventure/kill_all_mobs minecraft:bogged
+scoreboard players set @s adv.success 0
+
+execute store success score @s adv.success run advancement revoke @s only minecraft:adventure/kill_all_mobs minecraft:breeze
+execute if score @s adv.success matches 1 run advancement grant @s only advhelper:kill_all_mobs breeze
+execute if score @s adv.success matches 1 run advancement grant @s only minecraft:adventure/kill_all_mobs minecraft:breeze
+scoreboard players set @s adv.success 0
+
+execute store success score @s adv.success run advancement revoke @s only minecraft:adventure/kill_all_mobs minecraft:camel_husk
+execute if score @s adv.success matches 1 run advancement grant @s only advhelper:kill_all_mobs camel_husk
+execute if score @s adv.success matches 1 run advancement grant @s only minecraft:adventure/kill_all_mobs minecraft:camel_husk
+scoreboard players set @s adv.success 0
+
 execute store success score @s adv.success run advancement revoke @s only minecraft:adventure/kill_all_mobs minecraft:cave_spider
 execute if score @s adv.success matches 1 run advancement grant @s only advhelper:kill_all_mobs cave_spider
 execute if score @s adv.success matches 1 run advancement grant @s only minecraft:adventure/kill_all_mobs minecraft:cave_spider
+scoreboard players set @s adv.success 0
+
+execute store success score @s adv.success run advancement revoke @s only minecraft:adventure/kill_all_mobs minecraft:creaking
+execute if score @s adv.success matches 1 run advancement grant @s only advhelper:kill_all_mobs creaking
+execute if score @s adv.success matches 1 run advancement grant @s only minecraft:adventure/kill_all_mobs minecraft:creaking
 scoreboard players set @s adv.success 0
 
 execute store success score @s adv.success run advancement revoke @s only minecraft:adventure/kill_all_mobs minecraft:creeper
@@ -43,6 +63,11 @@ execute if score @s adv.success matches 1 run advancement grant @s only advhelpe
 execute if score @s adv.success matches 1 run advancement grant @s only minecraft:adventure/kill_all_mobs minecraft:evoker
 scoreboard players set @s adv.success 0
 
+execute store success score @s adv.success run advancement revoke @s only minecraft:adventure/kill_all_mobs minecraft:frostbite
+execute if score @s adv.success matches 1 run advancement grant @s only advhelper:kill_all_mobs frostbite
+execute if score @s adv.success matches 1 run advancement grant @s only minecraft:adventure/kill_all_mobs minecraft:frostbite
+scoreboard players set @s adv.success 0
+
 execute store success score @s adv.success run advancement revoke @s only minecraft:adventure/kill_all_mobs minecraft:ghast
 execute if score @s adv.success matches 1 run advancement grant @s only advhelper:kill_all_mobs ghast
 execute if score @s adv.success matches 1 run advancement grant @s only minecraft:adventure/kill_all_mobs minecraft:ghast
@@ -66,6 +91,11 @@ scoreboard players set @s adv.success 0
 execute store success score @s adv.success run advancement revoke @s only minecraft:adventure/kill_all_mobs minecraft:magma_cube
 execute if score @s adv.success matches 1 run advancement grant @s only advhelper:kill_all_mobs magma_cube
 execute if score @s adv.success matches 1 run advancement grant @s only minecraft:adventure/kill_all_mobs minecraft:magma_cube
+scoreboard players set @s adv.success 0
+
+execute store success score @s adv.success run advancement revoke @s only minecraft:adventure/kill_all_mobs minecraft:parched
+execute if score @s adv.success matches 1 run advancement grant @s only advhelper:kill_all_mobs parched
+execute if score @s adv.success matches 1 run advancement grant @s only minecraft:adventure/kill_all_mobs minecraft:parched
 scoreboard players set @s adv.success 0
 
 execute store success score @s adv.success run advancement revoke @s only minecraft:adventure/kill_all_mobs minecraft:phantom
@@ -156,6 +186,16 @@ scoreboard players set @s adv.success 0
 execute store success score @s adv.success run advancement revoke @s only minecraft:adventure/kill_all_mobs minecraft:zombie
 execute if score @s adv.success matches 1 run advancement grant @s only advhelper:kill_all_mobs zombie
 execute if score @s adv.success matches 1 run advancement grant @s only minecraft:adventure/kill_all_mobs minecraft:zombie
+scoreboard players set @s adv.success 0
+
+execute store success score @s adv.success run advancement revoke @s only minecraft:adventure/kill_all_mobs minecraft:zombie_horse
+execute if score @s adv.success matches 1 run advancement grant @s only advhelper:kill_all_mobs zombie_horse
+execute if score @s adv.success matches 1 run advancement grant @s only minecraft:adventure/kill_all_mobs minecraft:zombie_horse
+scoreboard players set @s adv.success 0
+
+execute store success score @s adv.success run advancement revoke @s only minecraft:adventure/kill_all_mobs minecraft:zombie_nautilus
+execute if score @s adv.success matches 1 run advancement grant @s only advhelper:kill_all_mobs zombie_nautilus
+execute if score @s adv.success matches 1 run advancement grant @s only minecraft:adventure/kill_all_mobs minecraft:zombie_nautilus
 scoreboard players set @s adv.success 0
 
 execute store success score @s adv.success run advancement revoke @s only minecraft:adventure/kill_all_mobs minecraft:zombie_villager
