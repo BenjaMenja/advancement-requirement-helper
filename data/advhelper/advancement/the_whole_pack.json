@@ -1,0 +1,160 @@
+{
+  "parent": "minecraft:husbandry/tame_an_animal",
+  "criteria": {
+    "ashen": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:components": {
+              "minecraft:wolf/variant": "minecraft:ashen"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "black": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:components": {
+              "minecraft:wolf/variant": "minecraft:black"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "chestnut": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:components": {
+              "minecraft:wolf/variant": "minecraft:chestnut"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "pale": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:components": {
+              "minecraft:wolf/variant": "minecraft:pale"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "rusty": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:components": {
+              "minecraft:wolf/variant": "minecraft:rusty"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "snowy": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:components": {
+              "minecraft:wolf/variant": "minecraft:snowy"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "spotted": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:components": {
+              "minecraft:wolf/variant": "minecraft:spotted"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "striped": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:components": {
+              "minecraft:wolf/variant": "minecraft:striped"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:tame_animal"
+    },
+    "woods": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:components": {
+              "minecraft:wolf/variant": "minecraft:woods"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:tame_animal"
+    }
+  },
+  "requirements": [
+    [
+      "ashen"
+    ],
+    [
+      "black"
+    ],
+    [
+      "chestnut"
+    ],
+    [
+      "pale"
+    ],
+    [
+      "rusty"
+    ],
+    [
+      "snowy"
+    ],
+    [
+      "spotted"
+    ],
+    [
+      "striped"
+    ],
+    [
+      "woods"
+    ]
+  ]
+}
